@@ -1,0 +1,1 @@
+[[Delete a pokémon in your collection]]
