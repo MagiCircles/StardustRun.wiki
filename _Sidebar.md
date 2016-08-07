@@ -1,4 +1,3 @@
-F.A.Q.
-======
+### F.A.Q.
 
 [[Delete a pokémon in your collection]]
